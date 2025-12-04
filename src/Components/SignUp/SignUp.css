@@ -1,0 +1,19 @@
+.form-control {
+  width: 100%;
+  padding: 12px;
+  border: 1.4px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.form-control.is-invalid {
+  border-color: #dc3545 !important;
+  background: #ffe8e8;
+}
+
+.invalid-feedback {
+  color: #dc3545;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
